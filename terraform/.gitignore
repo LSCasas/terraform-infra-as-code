@@ -1,0 +1,12 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Crash log
+crash.log
+
+# Local variables file
+*.tfvars
+
+# Ignore .terraform directory (plugins)
+.terraform/
